@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спільна Дошка для Малювання</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            font-family: sans-serif;
+        }
+        h1 {
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            margin: 0;
+            pointer-events: none; /* Щоб не заважало малювати */
+            color: #333;
+        }
+        canvas {
+            display: block;
+            background: white;
+            cursor: crosshair;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Онлайн Дошка 🎨</h1>
+    <canvas id="whiteboard"></canvas>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
